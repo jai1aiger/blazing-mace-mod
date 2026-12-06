@@ -1,0 +1,6 @@
+*.jar
+*.mrpack
+*.zip
+__pycache__/
+build/
+.gradle/

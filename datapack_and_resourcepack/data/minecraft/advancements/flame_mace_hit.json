@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "hit_with_flame_mace": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "nbt": "{SelectedItem:{id:\"minecraft:mace\",components:{minecraft:custom_model_data:1b}}}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "minecraft:fire_spread"
+  }
+}
